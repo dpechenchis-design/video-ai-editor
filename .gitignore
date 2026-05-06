@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Project specific
+input/
+output/
+*.mp4
+*.mov
+*.srt
+*.json
+
+# Claude Code
+.claude/
